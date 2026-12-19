@@ -42,6 +42,20 @@ Laboratório com Nginx distribuindo tráfego entre duas instâncias Apache Tomca
  
 ---
  
+### 🛠️ [Ansible Server Automation](https://github.com/BarbaraFigueredo/ansible-server-automation)
+**Automação e configuração de servidores**
+ 
+Laboratório local de configuração de um servidor Linux com Ansible, do zero até o estado desejado, de forma repetível.
+ 
+- Instalação do Nginx e publicação de página HTML personalizada
+- Configuração gerada a partir de template Jinja2 e variáveis por grupo (`group_vars`)
+- Validação com `nginx -t`, handlers para reload e serviço habilitado na inicialização
+- Playbook idempotente: reexecuções não alteram um estado já aplicado
+ 
+`Ansible` `Linux` `Nginx` `YAML` `Jinja2`
+ 
+---
+ 
 ### 🏦 [FinBank](https://github.com/BarbaraFigueredo/fin-bank)
 **Aplicação full stack containerizada, publicada na Azure**
  
@@ -73,7 +87,7 @@ Laboratório inspirado em cenários de sistemas financeiros, focado em como uma 
 | Área | Tecnologias |
 |---|---|
 | **Cloud** | OCI (foco atual) · AWS (EC2, ECS, ECR, S3, RDS, VPC, IAM, CloudWatch) · Azure (Container Apps, ACR) |
-| **DevOps & Automação** | Docker · Docker Compose · GitHub Actions · CI/CD · Git · Shell Script |
+| **DevOps & Automação** | Terraform · Kubernetes · Ansible · Docker · Docker Compose · GitHub Actions · CI/CD · Git · Shell Script |
 | **Linux & Redes** | Linux (Ubuntu) · Nginx · Apache Tomcat · TCP/IP · DNS · Reverse Proxy · Load Balancing |
 | **Observabilidade** | Prometheus · Grafana · CloudWatch · Logs e métricas · Troubleshooting |
 | **Backend & Dados** | Python · Django · DRF · Java · Spring Boot · PostgreSQL · SQL · Redis · Celery |
@@ -82,6 +96,9 @@ Laboratório inspirado em cenários de sistemas financeiros, focado em como uma 
   <img src="https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat-square&logo=oracle&logoColor=white" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
   <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
+  <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
@@ -93,7 +110,7 @@ Laboratório inspirado em cenários de sistemas financeiros, focado em como uma 
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
 </p>
  
-**Em estudo agora:** Kubernetes · GitOps · Oracle Cloud Infrastructure (OCI) · migração multicloud
+**Em estudo agora:** GitOps · Oracle Cloud Infrastructure (OCI) · migração multicloud
  
 ---
  
